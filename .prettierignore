@@ -1,0 +1,17 @@
+.next/
+.next-preview/
+node_modules/
+outputs/
+videos/
+video_analysis/
+coverage/
+playwright-report/
+test-results/
+demo/
+public/landing/
+assets/generated/
+assets/vendor/
+assets/fonts/
+convex/_generated/
+package-lock.json
+*.tsbuildinfo

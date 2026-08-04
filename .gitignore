@@ -1,0 +1,87 @@
+# Secrets and local environment
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.production.local
+*service-account*.json
+*credentials*.json
+*-key.json
+gcp-*.json
+.gcp-key.json
+
+# Dependencies and build output
+node_modules/
+.next/
+.next-preview/
+.convex/
+.vercel/
+.turbo/
+out/
+dist/
+build/
+coverage/
+playwright-report/
+blob-report/
+test-results/
+*.tsbuildinfo
+next-env.d.ts
+.eslintcache
+
+# Generated media and runtime output
+outputs/
+videos/
+video_analysis/
+video-analysis/
+video analysis/
+
+# Local presentation, audit, and scratch artifacts
+.presentation-work/
+.codex-slide-audit/
+.cache/
+.tmp/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+*.pid
+*.pid.lock
+
+# Rebuildable asset caches and scratch files
+assets/generated/icon-query-cache.json
+assets/generated/icon-choice-cache.json
+assets/generated/icon-rerank-cache.json
+assets/generated/icon-library-query-cache.json
+assets/generated/iconify/
+assets/generated/index-backups/
+assets/generated/icon-library/anchor-candidates/
+assets/generated/icon-library/png/
+assets/fonts/.fccache/
+assets/vendor/openmoji/.build-progress.txt
+
+# Internal comparison notes and raw analysis (not product documentation)
+LAMINA-UPGRADE-REPORT.md
+UPGRADE-ROADMAP.md
+laminalabs/
+imp.md
+simiarch.md
+improvement-plan-lamina.md
+
+# Local agent/editor state
+.agents/
+.claude/
+skills-lock.json
+.vscode/
+.idea/
+
+# Logs and OS metadata
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db

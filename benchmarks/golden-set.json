@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "analysis": {
+    "width": 320,
+    "fps": 2,
+    "minimumSceneSeconds": 3,
+    "sceneFractions": [0.15, 0.4, 0.7, 0.98],
+    "discoverUnlisted": true
+  },
+  "videos": [
+    {
+      "id": "chalk-stablecoin",
+      "provider": "chalk",
+      "topic": "stablecoin-payments",
+      "label": "Chalk — stablecoin payments",
+      "path": "videos/chalk/1a4c715d-c7af-4bb4-a7d7-d430da370ceb.mp4",
+      "sceneThreshold": 0.05
+    },
+    {
+      "id": "chalk-credit-score",
+      "provider": "chalk",
+      "topic": "credit-score",
+      "label": "Chalk — credit score",
+      "path": "videos/chalk/1ae22b4d-6d17-4ee4-9595-6c063781988c.mp4",
+      "sceneThreshold": 0.05
+    },
+    {
+      "id": "chalk-two-systems",
+      "provider": "chalk",
+      "topic": "mind-and-behavior",
+      "label": "Chalk — two systems of the mind",
+      "path": "videos/chalk/b1b9446c-7f89-4d8c-9edc-e877986a0074.mp4",
+      "sceneThreshold": 0.05
+    },
+    {
+      "id": "chalk-democracy",
+      "provider": "chalk",
+      "topic": "political-systems",
+      "label": "Chalk — democracy and dictatorship",
+      "path": "videos/chalk/c5b0a5ea-c559-44ca-b631-f08fb8c57de7.mp4",
+      "sceneThreshold": 0.05
+    },
+    {
+      "id": "reference-ad-creative",
+      "provider": "reference",
+      "topic": "ad-creative-platform",
+      "label": "Reference — ad creative platform",
+      "path": "videos/lamina/bAJ8qs8_FgAaM1RW.mp4",
+      "sceneThreshold": 0.12
+    },
+    {
+      "id": "reference-partnership",
+      "provider": "reference",
+      "topic": "partnership-proposal",
+      "label": "Reference — partnership proposal",
+      "path": "videos/lamina/lamina-video-4dbf420d-c670-432d-a756-2a1bbaed04eb.mp4",
+      "sceneThreshold": 0.12
+    },
+    {
+      "id": "reference-human-psychology-short",
+      "provider": "reference",
+      "topic": "mind-and-behavior",
+      "label": "Reference — human psychology short",
+      "path": "videos/lamina/lamina-video-5076a435-0547-4807-a153-9f1b0765479c.mp4",
+      "sceneThreshold": 0.12
+    },
+    {
+      "id": "reference-sponsorship",
+      "provider": "reference",
+      "topic": "event-sponsorship",
+      "label": "Reference — event sponsorship",
+      "path": "videos/lamina/lamina-video-944ada17-861a-4f4d-91a3-424e4ade8145 (2) (1).mp4",
+      "sceneThreshold": 0.12
+    },
+    {
+      "id": "reference-learning-pad",
+      "provider": "reference",
+      "topic": "learning-device",
+      "label": "Reference — learning pad",
+      "path": "videos/lamina/laminalabs.mp4",
+      "sceneThreshold": 0.12
+    },
+    {
+      "id": "reference-how-mind-works",
+      "provider": "reference",
+      "topic": "mind-and-behavior",
+      "label": "Reference — how the mind works",
+      "path": "videos/lamina/laminalabs_gen.mp4",
+      "sceneThreshold": 0.12
+    },
+    {
+      "id": "reference-credit-score",
+      "provider": "reference",
+      "topic": "credit-score",
+      "label": "Reference — credit score",
+      "path": "videos/lamina/TxhFAucmasL2SCXy.mp4",
+      "sceneThreshold": 0.12
+    },
+    {
+      "id": "quarantine-chalk-in-reference-folder",
+      "provider": "reference",
+      "topic": "credit-score",
+      "label": "Quarantine - Chalk-style export stored in the reference folder",
+      "path": "videos/lamina/70c145a9-da92-42fa-bfef-eb3ede0954f7.mp4",
+      "benchmarkRole": "quarantine",
+      "sceneThreshold": 0.08
+    }
+  ],
+  "pairs": [
+    {
+      "id": "credit-score",
+      "chalk": "chalk-credit-score",
+      "reference": "reference-credit-score"
+    },
+    {
+      "id": "mind-and-behavior",
+      "chalk": "chalk-two-systems",
+      "reference": "reference-how-mind-works"
+    }
+  ]
+}
